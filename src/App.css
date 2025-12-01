@@ -1,0 +1,87 @@
+/* Global styles */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #000000; /* Change this to set the overall background */
+  color: #ffffff;
+}
+
+.App {
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.placeholder,
+.streamlist {
+  background-color: #000000; /* Page section background */
+  padding: 2rem;
+  margin: 2rem auto;
+  max-width: 600px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgb(0, 0, 0);
+}
+
+/* Stream list items */
+.stream-items {
+  list-style: none;
+  padding: 0;
+  margin-top: 2rem;
+}
+
+.stream-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  font-size: 1.4rem; /* Streamlist text size*/
+}
+
+/* Optional: style completed items */
+.stream-item .completed {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+input[type="text"] {
+  padding: 0.5rem;
+  font-size: 1rem;
+  border: 1px solid #022952;
+  border-radius: 4px;
+}
+
+button[type="submit"] {
+  background-color: #000000; 
+  color: white;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button[type="submit"]:hover {
+  background-color: #000000;
+}
+
+button[type="submit"]:hover {
+  background-color: #000000;
+}
+footer {
+  position: fixed;
+  bottom: 0;             /* aligns to bottom margin */
+  left: 0;
+  width: 100%;
+  background-color: #111;
+  color: #ccc;
+  text-align: center;
+  padding: 8px 0;
+  font-size: 12px;
+}
